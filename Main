@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Личная страница Рустамова Кирилла: увлечения, хобби и проекты." />
+    <title>Обо мне — Рустамов Кирилл</title>
+    <link rel="icon" href="https://learn.algoritmika.org/uploads/2021/04/Group%201_0_1618254571.png" type="image/png">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="link-header" href="index.html">Главная</a>
+        <a class="link-header" href="about.html">Обо мне</a>
+        <a class="link-header" href="contacts.html">Контакты</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Рустамов Кирилл</h1>
+      <p>Привет! Меня зовут Кирилл, и это моя личная страница.</p>
+
+      <h2>Мои увлечения</h2>
+      <ul>
+        <li>Люблю играть в игры</li>
+        <li>Катаюсь на скейте, велосипеде и самокате</li>
+        <li>Делаю сайты</li>
+      </ul>
+
+      <img src="https://learn.algoritmika.org/uploads/2021/04/sky-1871753_1280%201_0_1618254989.png" 
+           width="350" height="250" alt="Небо" />
+      <img src="https://learn.algoritmika.org/uploads/2021/04/skateboard-309603%201_0_1618254985.png" 
+           width="350" height="250" alt="Скейтборд" />
+    </main>
+
+    <footer>
+      <p>© 2025 Рустамов Кирилл</p>
+      <a class="social" href="https://t.me/yourusername" target="_blank">
+        <img src="https://learn.algoritmika.org/uploads/2021/04/Group%201_0_1618254571.png" 
+             width="40" height="40" alt="Telegram" />
+      </a>
+    </footer>
+  </body>
+</html>
