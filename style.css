@@ -1,0 +1,44 @@
+body {
+    font-family: sans-serif;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ7-SQHqRaLHdlQBNKORJ3BzYFRzrA8rz5cg&s");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+header {
+    background-color: lawngreen;
+    padding: 15px;
+}
+ 
+.link-header {
+    background-color: aqua;
+    border-radius: 15px;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.link-header:hover {
+    text-decoration: underline;
+    background-color: rgba(0, 255, 255, 0.832);
+}
+
+.link-header:focus {
+    background-color: red;
+}
+
+h1 {
+    background-color: brown;
+    border-radius: 15%;
+}
+
+li {
+    list-style-type:none;
+}
+
+li::before {
+    content: '👍';
+}
+ footer {
+    background-color: lawngreen;
+    padding: 15px;
+ }
